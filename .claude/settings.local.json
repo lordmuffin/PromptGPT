@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python anytype_to_pdf.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
